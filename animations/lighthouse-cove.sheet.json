@@ -1,0 +1,162 @@
+{
+  "frames": [
+    {
+      "duration": 110,
+      "filename": "lighthouse-cove#0",
+      "frame": {
+        "h": 384,
+        "w": 512,
+        "x": 0,
+        "y": 0
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 384,
+        "w": 512
+      },
+      "spriteSourceSize": {
+        "h": 384,
+        "w": 512,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 100,
+      "filename": "lighthouse-cove#1",
+      "frame": {
+        "h": 384,
+        "w": 512,
+        "x": 514,
+        "y": 0
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 384,
+        "w": 512
+      },
+      "spriteSourceSize": {
+        "h": 384,
+        "w": 512,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 110,
+      "filename": "lighthouse-cove#2",
+      "frame": {
+        "h": 384,
+        "w": 512,
+        "x": 1028,
+        "y": 0
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 384,
+        "w": 512
+      },
+      "spriteSourceSize": {
+        "h": 384,
+        "w": 512,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 100,
+      "filename": "lighthouse-cove#3",
+      "frame": {
+        "h": 384,
+        "w": 512,
+        "x": 0,
+        "y": 386
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 384,
+        "w": 512
+      },
+      "spriteSourceSize": {
+        "h": 384,
+        "w": 512,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 110,
+      "filename": "lighthouse-cove#4",
+      "frame": {
+        "h": 384,
+        "w": 512,
+        "x": 514,
+        "y": 386
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 384,
+        "w": 512
+      },
+      "spriteSourceSize": {
+        "h": 384,
+        "w": 512,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 100,
+      "filename": "lighthouse-cove#5",
+      "frame": {
+        "h": 384,
+        "w": 512,
+        "x": 1028,
+        "y": 386
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 384,
+        "w": 512
+      },
+      "spriteSourceSize": {
+        "h": 384,
+        "w": 512,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    }
+  ],
+  "meta": {
+    "app": "pixic",
+    "format": "RGBA8888",
+    "frameTags": [
+      {
+        "direction": "forward",
+        "from": 0,
+        "name": "sweep",
+        "to": 5
+      }
+    ],
+    "image": "lighthouse-cove.sheet.png",
+    "layers": [
+      {
+        "blendMode": "normal",
+        "name": "Layer 1",
+        "opacity": 255
+      }
+    ],
+    "scale": "4",
+    "size": {
+      "h": 770,
+      "w": 1540
+    },
+    "version": "0.1.0"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "pixic",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --hot app.tsx",
+    "mcp": "bun src/mcp/server.ts",
+    "build:native": "bunx napi build --manifest-path crates/pixic-napi/Cargo.toml --platform -o native --js index.cjs --dts index.d.cts",
+    "build:native:release": "bunx napi build --manifest-path crates/pixic-napi/Cargo.toml --platform --release -o native --js index.cjs --dts index.d.cts",
+    "build": "bun run build:native && bun build.ts",
+    "package:mac": "bun run build:native:release && bun build.ts --archive",
+    "web:dev": "bun web.ts",
+    "screenshot": "bun screenshot.ts",
+    "test": "bun test",
+    "test:rust": "cargo test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@gpuix/native": "0.11.0",
+    "@gpuix/solid": "0.11.0",
+    "@phosphor-icons/core": "^2.1.1",
+    "solid-js": "1.9.20"
+  },
+  "devDependencies": {
+    "@napi-rs/cli": "^3.11.1",
+    "@types/bun": "^1.2.0",
+    "typescript": "^5.3.0"
+  }
+}
